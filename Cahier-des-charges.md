@@ -34,6 +34,8 @@ Soulager la charge de gestion du parking du client via une interface simple.
 
 - Synchronisation des horaires des parkins à étages
 
+#Budget
+3 programmeurs junior(2000/mois) * 3 mois + 1000 de maintenance = 19000
 # discutions avec le client
 
 https://chatgpt.com/share/6710f713-4284-8004-8a5e-c42bbdaa7a50
