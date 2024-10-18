@@ -33,3 +33,7 @@ Soulager la charge de gestion du parking du client via une interface simple.
 - Notifications automatiques pour les abonnés
 
 - Synchronisation des horaires des parkins à étages
+
+# discutions avec le client
+
+https://chatgpt.com/share/6710f713-4284-8004-8a5e-c42bbdaa7a50
