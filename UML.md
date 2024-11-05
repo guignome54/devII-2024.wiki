@@ -1,0 +1,1 @@
+![UML diagramm](https://discord.com/channels/@me/1034102501760311317/1303341558745272381)
