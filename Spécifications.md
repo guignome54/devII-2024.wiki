@@ -9,7 +9,7 @@ Calcule le coût total pour une durée donnée.
 
 - Retourne un float représentant le coût total calculé : self.tarif * heures_totales.
 - Ne modifie pas l'état du parking ou des véhicules.
-RAISES :
+### RAISES :
 
 - TypeError : Si duration n'est pas une instance de datetime.timedelta.
 - ValueError : Si duration est négative ou nulle.
@@ -25,7 +25,7 @@ Enregistre un paiement.
 
 - Ajoute un dictionnaire avec les informations du paiement à self.payements.
 - Affiche un message confirmant l'enregistrement du paiement.
-RAISES :
+### RAISES :
 
 - ValueError : Si amount est négatif ou nul, ou si method n’est pas valide.
 
@@ -40,7 +40,7 @@ Gère l'occupation ou la libération d'une place de parking.
 
 - Change l'état de la place (is_available) et de l'attribut vehicule.is_parked.
 - Affiche un message indiquant si le véhicule s’est garé ou a quitté la place.
-RAISES :
+### RAISES :
 
 - ValueError : Si vehicule n'est pas valide.
 - PermissionError : Si un véhicule essaie de quitter une place qu'il n'occupe pas.
@@ -55,7 +55,7 @@ Ajoute un nouvel emplacement au parking.
 
 - Augmente la capacité totale du parking (self.capacity) de 1.
 - Ajoute un nouvel objet Emplacement à self._emplacements.
-RAISES :
+### RAISES :
 
 - ValueError : Si type n’est pas un type valide d’emplacement.
 
@@ -70,6 +70,6 @@ RAISES :
 
 - Diminue la capacité totale du parking (self.capacity) de 1.
 - Supprime l’emplacement spécifié de self._emplacements.
-RAISES :
+### RAISES :
 
 - ValueError : Si emplacement_id est invalide ou si l’emplacement est occupé.
