@@ -1,2 +1,1 @@
-![UML diagramm](https://discord.com/channels/@me/1034102501760311317/1303341558745272381)
-![image](https://cdn.discordapp.com/attachments/1034102501760311317/1303341558388490281/Diagramme_sans_nom_1_1.drawio?ex=672b66ea&is=672a156a&hm=a597e776abbfb7d900284b456183da378e307566c0e2b9a260eccf12345500db&)
+![image](https://github.com/user-attachments/assets/456079e7-7c90-45e3-8d81-b1d0b3d74357)
