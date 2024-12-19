@@ -17,7 +17,7 @@ L'objectif principal de ce projet est de simplifier la gestion quotidienne du pa
 # 4. Parties prenantes
 Client : M. Antoine Stationneur
 
-Prestataires : Kwizera Dorian - TRUONG Timothy - LADRIÈRE Guillaume (Groupe 2TL2-8)
+Prestataires : LADRIÈRE Guillaume - Kwizera Dorian - TRUONG Timothy (Groupe 2TL2-8)
 
 Utilisateurs : M. Stationneur (gérant) ainsi que ses employés.
 
